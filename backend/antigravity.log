@@ -1,0 +1,1983 @@
+[2026-05-19 19:35:52] AUTH EVENT | USER LOGIN | Email:  | Status: FAILED | Details: Invalid credentials
+[2026-05-19 19:36:09] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: FAILED | Details: Invalid credentials
+[2026-05-19 19:36:48] AUTH EVENT | USER REGISTRATION | Email: sunbalshehzadig@gmail.com | Status: SUCCESS | Details: User ID: u-9ee255f2
+[2026-05-19 19:37:01] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: SUCCESS | Details: User ID: u-9ee255f2
+
+================================================================================
+[2026-05-19 19:39:29] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "I need a plumber in Lahore"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction (MOCK)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    No API Key provided. Using fallback logic.
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 19:39:29] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "Mujhe electrician chahiye"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction (MOCK)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    No API Key provided. Using fallback logic.
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 19:39:29] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "صفائی والا لاہور"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction (MOCK)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    No API Key provided. Using fallback logic.
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 19:40:09] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "I need a plumber in Lahore"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction Error (Falling back to mock)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+    domain: "googleapis.com"
+    metadata {
+      key: "service"
+      value: "generativelanguage.googleapis.com"
+    }
+    , locale: "en-US"
+    message: "API key not valid. Please pass a valid API key."
+    ]
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 19:40:10] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "Mujhe electrician chahiye"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction Error (Falling back to mock)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+    domain: "googleapis.com"
+    metadata {
+      key: "service"
+      value: "generativelanguage.googleapis.com"
+    }
+    , locale: "en-US"
+    message: "API key not valid. Please pass a valid API key."
+    ]
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 19:40:10] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "صفائی والا لاہور"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction Error (Falling back to mock)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+    domain: "googleapis.com"
+    metadata {
+      key: "service"
+      value: "generativelanguage.googleapis.com"
+    }
+    , locale: "en-US"
+    message: "API key not valid. Please pass a valid API key."
+    ]
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 19:41:21] ANTIGRAVITY MULTI-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "mujy kal suba 10 bjy plumber lahore gulberg m chaye"
+--------------------------------------------------------------------------------
+Agent 1: Intent Understanding Agent
+  Action: Intent Extraction Error (Falling back to mock)
+  Thought: Analyzing user query to extract service type, location, and urgency. Supporting English, Urdu, and Roman Urdu.
+  Output:
+    404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+--------------------------------------------------------------------------------
+Agent 2: Provider Discovery Agent
+  Action: Provider Search
+  Thought: Searching for Plumber providers in Lahore.
+  Output:
+    {
+      "found_count": 0,
+      "providers": []
+    }
+--------------------------------------------------------------------------------
+Agent 3: Ranking Agent
+  Action: Ranking
+  Thought: Ranking providers based on rating and distance.
+  Output:
+    No providers to rank.
+--------------------------------------------------------------------------------
+Final Response: "Sorry, any Plumber does not exist near to you in Lahore."
+================================================================================
+
+================================================================================
+[2026-05-19 20:36:58] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "I need a plumber in Lahore"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse (Fallback)
+  Thought: Parsing failed (Expecting value: line 1 column 1 (char 0)). Using robust default mapping.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "AC Repairing",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500.0
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-1C8181CE",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled."
+================================================================================
+
+================================================================================
+[2026-05-19 20:36:59] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "Mujhe electrician chahiye"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse (Fallback)
+  Thought: Parsing failed (Expecting value: line 1 column 1 (char 0)). Using robust default mapping.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "AC Repairing",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500.0
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-82CE496C",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled."
+================================================================================
+
+================================================================================
+[2026-05-19 20:37:00] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: test_user
+Query: "صفائی والا لاہور"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse (Fallback)
+  Thought: Parsing failed (Expecting value: line 1 column 1 (char 0)). Using robust default mapping.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "AC Repairing",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500.0
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-A313B5E4",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled."
+================================================================================
+[2026-05-19 20:55:21] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: SUCCESS | Details: User ID: u-9ee255f2
+
+================================================================================
+[2026-05-19 20:56:10] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse (Fallback)
+  Thought: Parsing failed (Expecting value: line 1 column 1 (char 0)). Using robust default mapping.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "AC Repairing",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500.0
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-F14012BE",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled."
+================================================================================
+[2026-05-19 20:57:24] AUTH EVENT | PROVIDER LOGIN | Email: sunbalshehzadig@gmail.com | Status: FAILED | Details: Invalid credentials
+[2026-05-19 20:57:28] AUTH EVENT | PROVIDER LOGIN | Email: sunbalshehzadig@gmail.com | Status: FAILED | Details: Invalid credentials
+[2026-05-19 20:57:44] AUTH EVENT | PROVIDER LOGIN | Email: sunbalshehzadig@gmail.com | Status: FAILED | Details: Invalid credentials
+[2026-05-19 21:50:22] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: SUCCESS | Details: User ID: u-9ee255f2
+
+================================================================================
+[2026-05-19 21:51:43] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "mujy kal suba 10 bjy plumber chaye karachi m"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse (Fallback)
+  Thought: Parsing failed (Expecting value: line 1 column 1 (char 0)). Using robust default mapping.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "AC Repairing",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500.0
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-862A70FC",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled."
+================================================================================
+
+================================================================================
+[2026-05-19 21:56:22] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse (Fallback)
+  Thought: Parsing failed (Expecting value: line 1 column 1 (char 0)). Using robust default mapping.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "AC Repairing",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500.0
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-786E82B9",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your booking with Ali AC Services is confirmed for 10:00 AM. A reminder is scheduled."
+================================================================================
+[2026-05-19 22:16:31] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: SUCCESS | Details: User ID: u-9ee255f2
+
+================================================================================
+[2026-05-19 22:16:41] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    Roman Urdu
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse
+  Thought: Parsing user query to extract service type, location, urgency, and budget constraints in JSON.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 3,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_02",
+          "name": "Yasir AC Repairs",
+          "service_type": "AC Technician",
+          "rating": 4.2,
+          "hourly_rate": 1800.0,
+          "location": "G-11, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_ac_03",
+          "name": "Kashif AC Master",
+          "service_type": "AC Technician",
+          "rating": 4.5,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_ac_02": {
+          "reliability_score": 84,
+          "remarks": "Good history, reliable with minor delay history."
+        },
+        "prov_ac_03": {
+          "reliability_score": 90,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Yasir AC Repairs",
+        "distance_km": 3.0
+      },
+      {
+        "provider": "Kashif AC Master",
+        "distance_km": 6.4
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        },
+        "prov_ac_02": {
+          "status": "NEGOTIATION_REQUIRED",
+          "hourly_rate": 1800.0,
+          "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+        },
+        "prov_ac_03": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-55983A38",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Aapki booking confirm ho gai hai, Ali AC Services ka ek AC Technician aapke ghar 10:00 AM par pahunchega. Aapki service ke liye shukriya, hum aapko behtareen service provide karne ki koshish karenge.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Aapki booking confirm ho gai hai, Ali AC Services ka ek AC Technician aapke ghar 10:00 AM par pahunchega. Aapki service ke liye shukriya, hum aapko behtareen service provide karne ki koshish karenge."
+================================================================================
+[2026-05-19 22:19:37] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: SUCCESS | Details: User ID: u-9ee255f2
+
+================================================================================
+[2026-05-19 22:19:55] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "I need an electrician in G-11 near me, budget 2000"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse
+  Thought: Parsing user query to extract service type, location, urgency, and budget constraints in JSON.
+  Output:
+    {
+      "service_type": "Electrician",
+      "location": "G-11",
+      "urgency": "Medium",
+      "details": "",
+      "language_detected": "English",
+      "budget_constraint": 2000
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-11' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-11",
+      "coordinates": {
+        "lat": 33.66,
+        "lng": 72.99
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'Electrician'.
+  Output:
+    {
+      "found_count": 2,
+      "providers": [
+        {
+          "id": "prov_gen_01",
+          "name": "Sajid Plumber Shop",
+          "service_type": "Electrician",
+          "rating": 4.7,
+          "hourly_rate": 1200.0,
+          "location": "G-11",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        },
+        {
+          "id": "prov_gen_02",
+          "name": "Babar General Works",
+          "service_type": "Electrician",
+          "rating": 4.1,
+          "hourly_rate": 1600.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": null,
+          "contact_number": null,
+          "work_experience": null,
+          "availability_hours": null,
+          "password": null
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_gen_01": {
+          "reliability_score": 94,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        },
+        "prov_gen_02": {
+          "reliability_score": 82,
+          "remarks": "Good history, reliable with minor delay history."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.66, 72.99).
+  Output:
+    [
+      {
+        "provider": "Sajid Plumber Shop",
+        "distance_km": 2.1
+      },
+      {
+        "provider": "Babar General Works",
+        "distance_km": 3.8
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 2000.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_gen_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1200.0,
+          "reason": "Provider rate 1200.0 PKR falls within budget limits."
+        },
+        "prov_gen_02": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1600.0,
+          "reason": "Provider rate 1600.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Sajid Plumber Shop",
+      "reasoning": "Closest available provider with high rating. Selected Sajid Plumber Shop (2.1 km away, rating: 4.7) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Sajid Plumber Shop.
+  Output:
+    {
+      "booking_id": "BK-A530EB80",
+      "provider_id": "prov_gen_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your electrician service booking with Sajid Plumber Shop is confirmed and our team will arrive at 10:00 AM. Please feel free to contact us if you need any further assistance or have any questions regarding your booking.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your electrician service booking with Sajid Plumber Shop is confirmed and our team will arrive at 10:00 AM. Please feel free to contact us if you need any further assistance or have any questions regarding your booking."
+================================================================================
+[2026-05-19 23:01:37] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: FAILED | Details: Invalid credentials
+[2026-05-19 23:01:40] AUTH EVENT | USER LOGIN | Email: sunbalshehzadig@gmail.com | Status: FAILED | Details: Invalid credentials
+[2026-05-19 23:03:18] AUTH EVENT | USER REGISTRATION | Email: user_7026@example.com | Status: SUCCESS | Details: User ID: u-a46daeaa
+[2026-05-19 23:06:39] AUTH EVENT | USER REGISTRATION | Email: user_9367@example.com | Status: SUCCESS | Details: User ID: u-6aa45d0b
+[2026-05-19 23:06:39] AUTH EVENT | USER LOGIN | Email: user_9367@example.com | Status: SUCCESS | Details: User ID: u-6aa45d0b
+
+================================================================================
+[2026-05-19 23:06:50] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "I need an electrician in G-11 near me, budget 2000"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    English
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse
+  Thought: Parsing user query to extract service type, location, urgency, and budget constraints in JSON.
+  Output:
+    {
+      "service_type": "Electrician",
+      "location": "G-11",
+      "urgency": "Medium",
+      "details": "",
+      "language_detected": "English",
+      "budget_constraint": 2000
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-11' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-11",
+      "coordinates": {
+        "lat": 33.66,
+        "lng": 72.99
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'Electrician'.
+  Output:
+    {
+      "found_count": 1,
+      "providers": [
+        {
+          "id": "prov_elec_01",
+          "name": "Hamza Electric Solution",
+          "service_type": "Electrician",
+          "rating": 4.9,
+          "hourly_rate": 1500.0,
+          "location": "F-10, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": "hamza.electric@gmail.com",
+          "contact_number": "03112223334",
+          "work_experience": "7 years experience",
+          "availability_hours": "09:00 AM - 09:00 PM",
+          "password": "123",
+          "success_rate": "97%",
+          "latitude": 33.69,
+          "longitude": 73.01
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_elec_01": {
+          "reliability_score": 98,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.66, 72.99).
+  Output:
+    [
+      {
+        "provider": "Hamza Electric Solution",
+        "distance_km": 3.8
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 2000.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_elec_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1500.0,
+          "reason": "Provider rate 1500.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Hamza Electric Solution",
+      "reasoning": "Closest available provider with high rating. Selected Hamza Electric Solution (3.8 km away, rating: 4.9) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Hamza Electric Solution.
+  Output:
+    {
+      "booking_id": "BK-1B3BD964",
+      "provider_id": "prov_elec_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Your electrician from Hamza Electric Solution will arrive at 10:00 AM to provide you with the best possible service. Please feel free to contact us if you need any further assistance or have any questions regarding your booking.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Your electrician from Hamza Electric Solution will arrive at 10:00 AM to provide you with the best possible service. Please feel free to contact us if you need any further assistance or have any questions regarding your booking."
+================================================================================
+[2026-05-19 23:19:10] AUTH EVENT | USER REGISTRATION | Email: user_9724@example.com | Status: SUCCESS | Details: User ID: u-6c2d746f
+[2026-05-19 23:19:10] AUTH EVENT | USER LOGIN | Email: user_9724@example.com | Status: SUCCESS | Details: User ID: u-6c2d746f
+
+================================================================================
+[2026-05-19 23:20:22] ANTIGRAVITY 10-AGENT EXECUTION TRACE
+User ID: user_123
+Query: "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees"
+--------------------------------------------------------------------------------
+Agent 1: Language Recognition Agent
+  Action: language_detect
+  Thought: Analyzing user input to detect query language dialect.
+  Output:
+    Roman Urdu
+--------------------------------------------------------------------------------
+Agent 2: Intent Understanding Agent
+  Action: groq_parse
+  Thought: Parsing user query to extract service type, location, urgency, and budget constraints in JSON.
+  Output:
+    {
+      "service_type": "AC Technician",
+      "location": "G-13",
+      "urgency": "High",
+      "details": "",
+      "language_detected": "Roman Urdu",
+      "budget_constraint": 1500
+    }
+--------------------------------------------------------------------------------
+Agent 3: Location Resolution Agent
+  Action: geocode_resolve
+  Thought: Resolving textual location 'G-13' to mock geocoordinates.
+  Output:
+    {
+      "resolved_location": "G-13",
+      "coordinates": {
+        "lat": 33.65,
+        "lng": 72.96
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 4: Provider Discovery Agent
+  Action: sheet_search
+  Thought: Retrieving candidate providers for service category: 'AC Technician'.
+  Output:
+    {
+      "found_count": 1,
+      "providers": [
+        {
+          "id": "prov_ac_01",
+          "name": "Ali AC Services",
+          "service_type": "AC Technician",
+          "rating": 4.8,
+          "hourly_rate": 1400.0,
+          "location": "G-13, Islamabad",
+          "availability": true,
+          "distance_km": null,
+          "email": "ali.ac@gmail.com",
+          "contact_number": "03001234567",
+          "work_experience": "8 years experience",
+          "availability_hours": "09:00 AM - 06:00 PM",
+          "password": "123",
+          "success_rate": "98%",
+          "latitude": 33.65,
+          "longitude": 72.96
+        }
+      ]
+    }
+--------------------------------------------------------------------------------
+Agent 5: Behavioral Profiling Agent
+  Action: profile_evaluate
+  Thought: Analyzing provider profiles and ratings to calculate reliability scores out of 100.
+  Output:
+    {
+      "profiles": {
+        "prov_ac_01": {
+          "reliability_score": 96,
+          "remarks": "Excellent history, highly reliable, positive customer reviews."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 6: Routing & ETA Agent
+  Action: route_calculate
+  Thought: Calculating routing distances and estimated travel times to coordinates (33.65, 72.96).
+  Output:
+    [
+      {
+        "provider": "Ali AC Services",
+        "distance_km": 2.1
+      }
+    ]
+--------------------------------------------------------------------------------
+Agent 7: Rate Negotiator Agent
+  Action: rate_check
+  Thought: Checking provider hourly rates against target budget constraint: 1500.0.
+  Output:
+    {
+      "negotiations": {
+        "prov_ac_01": {
+          "status": "COMPLIANT",
+          "hourly_rate": 1400.0,
+          "reason": "Provider rate 1400.0 PKR falls within budget limits."
+        }
+      }
+    }
+--------------------------------------------------------------------------------
+Agent 8: Decision & Ranking Agent
+  Action: decide_rank
+  Thought: Unified decision utility calculation completed.
+  Output:
+    {
+      "selected": "Ali AC Services",
+      "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+    }
+--------------------------------------------------------------------------------
+Agent 9: Booking Agent
+  Action: booking_commit
+  Thought: Verifying availability and creating booking slot for provider Ali AC Services.
+  Output:
+    {
+      "booking_id": "BK-DCABD0FD",
+      "provider_id": "prov_ac_01",
+      "status": "Confirmed",
+      "estimated_arrival": "10:00 AM"
+    }
+--------------------------------------------------------------------------------
+Agent 10: Follow-Up & Reminder Agent
+  Action: followup_generate
+  Thought: Generating a polite, multilingual booking confirmation and scheduling a reminder message.
+  Output:
+    {
+      "message": "Aapki booking confirm ho gai hai, Ali AC Services ka ek AC Technician aapke ghar 10:00 AM par pahunchega. Aapki service ke liye shukriya, hum aapko behtareen service provide karne ki koshish karenge.",
+      "reminder": "Reminder scheduled 1 hour before appointment"
+    }
+--------------------------------------------------------------------------------
+Final Response: "Aapki booking confirm ho gai hai, Ali AC Services ka ek AC Technician aapke ghar 10:00 AM par pahunchega. Aapki service ke liye shukriya, hum aapko behtareen service provide karne ki koshish karenge."
+================================================================================
+[2026-05-19 23:31:45] AUTH EVENT | USER REGISTRATION | Email: user_5090@example.com | Status: SUCCESS | Details: User ID: u-36ad99cc
+[2026-05-19 23:31:45] AUTH EVENT | USER LOGIN | Email: user_5090@example.com | Status: SUCCESS | Details: User ID: u-36ad99cc

@@ -1,0 +1,229 @@
+{
+  "session_id": "d49e115e-71cc-4df2-bb7f-4edb7e72b037",
+  "timestamp": "2026-05-19T22:16:41.854061",
+  "user_id": "user_123",
+  "user_message": "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees",
+  "workplan": {
+    "goal": "Handle user request for AC Technician in G-13 with budget 1500.0",
+    "steps_planned": [
+      "Extract intent from user message",
+      "Resolve location to lat/lng",
+      "Search for available providers",
+      "Rank providers based on 6-factor algorithm",
+      "Handle budget constraints",
+      "Simulate booking and notifications",
+      "Generate trace and summary"
+    ]
+  },
+  "steps_executed": [
+    {
+      "name": "Language Recognition Agent",
+      "tool_called": "language_detect",
+      "input": {
+        "text": "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees"
+      },
+      "output": "Roman Urdu",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Intent Understanding Agent",
+      "tool_called": "groq_parse",
+      "input": {
+        "text": "Mujhe kal subah G-13 mein AC technician chahiye, budget 1500 rupees"
+      },
+      "output": {
+        "service_type": "AC Technician",
+        "location": "G-13",
+        "urgency": "High",
+        "details": "",
+        "language_detected": "Roman Urdu",
+        "budget_constraint": 1500
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Location Resolution Agent",
+      "tool_called": "geocode_resolve",
+      "input": {
+        "data": "Resolving textual location 'G-13' to mock geocoordinates."
+      },
+      "output": {
+        "resolved_location": "G-13",
+        "coordinates": {
+          "lat": 33.65,
+          "lng": 72.96
+        }
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Provider Discovery Agent",
+      "tool_called": "sheet_search",
+      "input": {
+        "data": "Retrieving candidate providers for service category: 'AC Technician'."
+      },
+      "output": {
+        "found_count": 3,
+        "providers": [
+          {
+            "id": "prov_ac_01",
+            "name": "Ali AC Services",
+            "service_type": "AC Technician",
+            "rating": 4.8,
+            "hourly_rate": 1400.0,
+            "location": "G-13, Islamabad",
+            "availability": true,
+            "distance_km": null,
+            "email": null,
+            "contact_number": null,
+            "work_experience": null,
+            "availability_hours": null,
+            "password": null
+          },
+          {
+            "id": "prov_ac_02",
+            "name": "Yasir AC Repairs",
+            "service_type": "AC Technician",
+            "rating": 4.2,
+            "hourly_rate": 1800.0,
+            "location": "G-11, Islamabad",
+            "availability": true,
+            "distance_km": null,
+            "email": null,
+            "contact_number": null,
+            "work_experience": null,
+            "availability_hours": null,
+            "password": null
+          },
+          {
+            "id": "prov_ac_03",
+            "name": "Kashif AC Master",
+            "service_type": "AC Technician",
+            "rating": 4.5,
+            "hourly_rate": 1500.0,
+            "location": "F-10, Islamabad",
+            "availability": true,
+            "distance_km": null,
+            "email": null,
+            "contact_number": null,
+            "work_experience": null,
+            "availability_hours": null,
+            "password": null
+          }
+        ]
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Behavioral Profiling Agent",
+      "tool_called": "profile_evaluate",
+      "input": {
+        "data": "Analyzing provider profiles and ratings to calculate reliability scores out of 100."
+      },
+      "output": {
+        "profiles": {
+          "prov_ac_01": {
+            "reliability_score": 96,
+            "remarks": "Excellent history, highly reliable, positive customer reviews."
+          },
+          "prov_ac_02": {
+            "reliability_score": 84,
+            "remarks": "Good history, reliable with minor delay history."
+          },
+          "prov_ac_03": {
+            "reliability_score": 90,
+            "remarks": "Excellent history, highly reliable, positive customer reviews."
+          }
+        }
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Routing & ETA Agent",
+      "tool_called": "route_calculate",
+      "input": {
+        "data": "Calculating routing distances and estimated travel times to coordinates (33.65, 72.96)."
+      },
+      "output": [
+        {
+          "provider": "Ali AC Services",
+          "distance_km": 2.1
+        },
+        {
+          "provider": "Yasir AC Repairs",
+          "distance_km": 3.0
+        },
+        {
+          "provider": "Kashif AC Master",
+          "distance_km": 6.4
+        }
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Rate Negotiator Agent",
+      "tool_called": "rate_check",
+      "input": {
+        "data": "Checking provider hourly rates against target budget constraint: 1500.0."
+      },
+      "output": {
+        "negotiations": {
+          "prov_ac_01": {
+            "status": "COMPLIANT",
+            "hourly_rate": 1400.0,
+            "reason": "Provider rate 1400.0 PKR falls within budget limits."
+          },
+          "prov_ac_02": {
+            "status": "NEGOTIATION_REQUIRED",
+            "hourly_rate": 1800.0,
+            "reason": "Provider rate 1800.0 PKR exceeds target budget constraint of 1500.0 PKR."
+          },
+          "prov_ac_03": {
+            "status": "COMPLIANT",
+            "hourly_rate": 1500.0,
+            "reason": "Provider rate 1500.0 PKR falls within budget limits."
+          }
+        }
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Decision & Ranking Agent",
+      "tool_called": "decide_rank",
+      "input": {
+        "data": "Unified decision utility calculation completed."
+      },
+      "output": {
+        "selected": "Ali AC Services",
+        "reasoning": "Closest available provider with high rating. Selected Ali AC Services (2.1 km away, rating: 4.8) because they offer the best balance of proximity, budget compliance, and a reliability score."
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Booking Agent",
+      "tool_called": "booking_commit",
+      "input": {
+        "data": "Verifying availability and creating booking slot for provider Ali AC Services."
+      },
+      "output": {
+        "booking_id": "BK-55983A38",
+        "provider_id": "prov_ac_01",
+        "status": "Confirmed",
+        "estimated_arrival": "10:00 AM"
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Follow-Up & Reminder Agent",
+      "tool_called": "followup_generate",
+      "input": {
+        "data": "Generating a polite, multilingual booking confirmation and scheduling a reminder message."
+      },
+      "output": {
+        "message": "Aapki booking confirm ho gai hai, Ali AC Services ka ek AC Technician aapke ghar 10:00 AM par pahunchega. Aapki service ke liye shukriya, hum aapko behtareen service provide karne ki koshish karenge.",
+        "reminder": "Reminder scheduled 1 hour before appointment"
+      },
+      "status": "SUCCESS"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "session_id": "8e4e7511-ff15-4d59-89eb-e058906d7b85",
+  "timestamp": "2026-05-19T23:06:50.368748",
+  "user_id": "user_123",
+  "user_message": "I need an electrician in G-11 near me, budget 2000",
+  "workplan": {
+    "goal": "Handle user request for Electrician in G-11 with budget 2000.0",
+    "steps_planned": [
+      "Extract intent from user message",
+      "Resolve location to lat/lng",
+      "Search for available providers",
+      "Rank providers based on 6-factor algorithm",
+      "Handle budget constraints",
+      "Simulate booking and notifications",
+      "Generate trace and summary"
+    ]
+  },
+  "steps_executed": [
+    {
+      "name": "Language Recognition Agent",
+      "tool_called": "language_detect",
+      "input": {
+        "text": "I need an electrician in G-11 near me, budget 2000"
+      },
+      "output": "English",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Intent Understanding Agent",
+      "tool_called": "groq_parse",
+      "input": {
+        "text": "I need an electrician in G-11 near me, budget 2000"
+      },
+      "output": {
+        "service_type": "Electrician",
+        "location": "G-11",
+        "urgency": "Medium",
+        "details": "",
+        "language_detected": "English",
+        "budget_constraint": 2000
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Location Resolution Agent",
+      "tool_called": "geocode_resolve",
+      "input": {
+        "data": "Resolving textual location 'G-11' to mock geocoordinates."
+      },
+      "output": {
+        "resolved_location": "G-11",
+        "coordinates": {
+          "lat": 33.66,
+          "lng": 72.99
+        }
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Provider Discovery Agent",
+      "tool_called": "sheet_search",
+      "input": {
+        "data": "Retrieving candidate providers for service category: 'Electrician'."
+      },
+      "output": {
+        "found_count": 1,
+        "providers": [
+          {
+            "id": "prov_elec_01",
+            "name": "Hamza Electric Solution",
+            "service_type": "Electrician",
+            "rating": 4.9,
+            "hourly_rate": 1500.0,
+            "location": "F-10, Islamabad",
+            "availability": true,
+            "distance_km": null,
+            "email": "hamza.electric@gmail.com",
+            "contact_number": "03112223334",
+            "work_experience": "7 years experience",
+            "availability_hours": "09:00 AM - 09:00 PM",
+            "password": "123",
+            "success_rate": "97%",
+            "latitude": 33.69,
+            "longitude": 73.01
+          }
+        ]
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Behavioral Profiling Agent",
+      "tool_called": "profile_evaluate",
+      "input": {
+        "data": "Analyzing provider profiles and ratings to calculate reliability scores out of 100."
+      },
+      "output": {
+        "profiles": {
+          "prov_elec_01": {
+            "reliability_score": 98,
+            "remarks": "Excellent history, highly reliable, positive customer reviews."
+          }
+        }
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Routing & ETA Agent",
+      "tool_called": "route_calculate",
+      "input": {
+        "data": "Calculating routing distances and estimated travel times to coordinates (33.66, 72.99)."
+      },
+      "output": [
+        {
+          "provider": "Hamza Electric Solution",
+          "distance_km": 3.8
+        }
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Rate Negotiator Agent",
+      "tool_called": "rate_check",
+      "input": {
+        "data": "Checking provider hourly rates against target budget constraint: 2000.0."
+      },
+      "output": {
+        "negotiations": {
+          "prov_elec_01": {
+            "status": "COMPLIANT",
+            "hourly_rate": 1500.0,
+            "reason": "Provider rate 1500.0 PKR falls within budget limits."
+          }
+        }
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Decision & Ranking Agent",
+      "tool_called": "decide_rank",
+      "input": {
+        "data": "Unified decision utility calculation completed."
+      },
+      "output": {
+        "selected": "Hamza Electric Solution",
+        "reasoning": "Closest available provider with high rating. Selected Hamza Electric Solution (3.8 km away, rating: 4.9) because they offer the best balance of proximity, budget compliance, and a reliability score."
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Booking Agent",
+      "tool_called": "booking_commit",
+      "input": {
+        "data": "Verifying availability and creating booking slot for provider Hamza Electric Solution."
+      },
+      "output": {
+        "booking_id": "BK-1B3BD964",
+        "provider_id": "prov_elec_01",
+        "status": "Confirmed",
+        "estimated_arrival": "10:00 AM"
+      },
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Follow-Up & Reminder Agent",
+      "tool_called": "followup_generate",
+      "input": {
+        "data": "Generating a polite, multilingual booking confirmation and scheduling a reminder message."
+      },
+      "output": {
+        "message": "Your electrician from Hamza Electric Solution will arrive at 10:00 AM to provide you with the best possible service. Please feel free to contact us if you need any further assistance or have any questions regarding your booking.",
+        "reminder": "Reminder scheduled 1 hour before appointment"
+      },
+      "status": "SUCCESS"
+    }
+  ]
+}
